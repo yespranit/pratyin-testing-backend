@@ -1,0 +1,9 @@
+target/
+*.log
+backend-log.txt
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+src/main/resources/application*.yml
