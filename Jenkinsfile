@@ -13,11 +13,9 @@ pipeline {
         stage('Deploy') {
             steps {
                 bat '''
-                    if not exist "C:\\ProgramData\\Jenkins\\backend-deploy" mkdir "C:\\ProgramData\\Jenkins\\backend-deploy"
+                    copy /Y "target\\fullstack-backend-1.0.0.jar" "C:\\Users\\pranit.t\\Downloads\\pratyin-testing-backend\\backend-deploy"
 
-                    copy /Y "target\\fullstack-backend-1.0.0.jar" "C:\\ProgramData\\Jenkins\\backend-deploy\\backend.jar"
-
-                    cd /d "C:\\ProgramData\\Jenkins\\backend-deploy"
+                    cd /d "C:\\Users\\pranit.t\\Downloads\\pratyin-testing-backend\\backend-deploy"
 
                     start "SpringBootBackend" /B java -jar backend.jar
                 '''
