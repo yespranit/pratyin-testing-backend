@@ -6,4 +6,4 @@ backend-log.txt
 !.env.example
 .idea/
 .vscode/
-src/main/resources/application*.yml
+
